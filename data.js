@@ -1,214 +1,164 @@
 /* =========================================================
-   بيانات الموقع — عدّل هذا الملف فقط لتحديث محتوى الموقع
+   SITE DATA — edit this file only to update the website
    ---------------------------------------------------------
-   • الصور توضع في مجلد assets/img/
-   • صور المشاريع في assets/img/projects/
-   • ملف السيرة في files/cv.pdf
-   • لإضافة مشروع: انسخ أي كتلة { ... } داخل projects وعدّلها
-     (لا تنسَ الفاصلة , بين المشاريع)
+   • Images go in assets/img/
+   • CV file goes in files/cv.pdf
+   • To add a job, certificate or skill: copy a { ... } block in
+     its list and edit it (keep the comma , between blocks)
    ========================================================= */
 
 window.SITE_DATA = {
 
-  /* ---------- البيانات الشخصية ---------- */
+  /* ---------- Profile ---------- */
   profile: {
-    name: "عبدالحميد عادل صالح",
-    fullName: "عبدالحميد عادل عبدالحميد صالح",
-    nameEn: "Abdelhmeed Adil Salih",
-    title: "مهندس شبكات أول",
-    subtitle: "دعم الشبكات · البنية التحتية لتقنية المعلومات",
-    location: "الرياض، المملكة العربية السعودية",
-    // ضع صورتك في assets/img/profile.jpg — إن لم توجد يظهر الحرف الأول من اسمك
+    name: "Abdelhmeed Salih",
+    fullName: "Abdelhmeed Adil Abdelhmeed Salih",
+    title: "Senior Network Engineer",
+    subtitle: "Network Support · IT Infrastructure",
+    location: "Riyadh, Saudi Arabia",
+    // Put your photo at assets/img/profile.jpg — until then your initial is shown
     photo: "assets/img/profile.jpg",
     cv: "files/cv.pdf",
     summary:
-      "مهندس شبكات ودعم تقني بخبرة تتجاوز 17 عاماً في تشغيل الشبكات المؤسسية والخوادم وخدمات المستخدمين والبنية التحتية لتقنية المعلومات في السعودية والسودان. أعمل عملياً على توجيه وتبديل Cisco، والشبكات الافتراضية VLAN، وبروتوكولات OSPF وEIGRP، والجدران النارية والاتصال عبر VPN، وWindows Server وMicrosoft 365 وVMware وحلول التخزين والنسخ الاحتياطي، مع خبرة في المراقبة وتحليل الأعطال من جذورها وتنسيق الموردين وقيادة فرق التشغيل.",
+      "Senior Network and IT Support Engineer with 17+ years of experience supporting enterprise networks, servers, end-user services, and IT infrastructure in Saudi Arabia and Sudan. Hands-on background in Cisco routing and switching, VLANs, OSPF and EIGRP, firewalls, VPN connectivity, Windows Server, Microsoft 365, VMware, storage, and backup solutions. Experienced in network monitoring, troubleshooting, root cause analysis, infrastructure rollouts, vendor coordination, IT asset management, and leading IT operations teams.",
     highlights: [
-      { value: "+17", label: "سنة خبرة" },
-      { value: "CCNA", label: "شهادة Cisco" },
-      { value: "3-2-1", label: "استراتيجية النسخ الاحتياطي" }
+      { value: "17+", label: "Years of experience" },
+      { value: "CCNA", label: "Cisco certified" },
+      { value: "3-2-1", label: "Backup strategy" }
     ]
   },
 
-  /* ---------- التواصل ---------- */
+  /* ---------- Contact ---------- */
   contact: {
-    // رقم واتساب بالصيغة الدولية بدون + أو أصفار بادئة
+    // WhatsApp number in international format, digits only
     whatsapp: "966553821066",
-    whatsappMessage: "مرحباً عبدالحميد، اطلعت على موقعك وأود التواصل معك.",
+    whatsappMessage: "Hello Abdelhmeed, I saw your website and would like to get in touch.",
     phone: "+966553821066",
     email: "hameido@live.com",
     linkedin: "https://www.linkedin.com/in/abdelhmeed-salih-4214272a3/",
-    github: "" // ضع رابط حسابك في GitHub إن أردت إظهاره
+    github: "" // add your GitHub profile link if you want it shown
   },
 
-  /* ---------- المشاريع ----------
-     title       : اسم المشروع
-     summary     : سطر قصير يظهر على البطاقة
-     description : الوصف الكامل (يظهر في النافذة). افصل الفقرات بسطر فارغ \n\n
-     tags        : الوسوم
-     images      : مسارات الصور — الأولى هي صورة الغلاف
-     year / org  : اختياري
-  -------------------------------- */
-  projects: [
-    {
-      title: "ربط مواقع المشاريع بالمكتب الرئيسي",
-      summary: "شبكة موحّدة تربط مواقع البناء بالمكتب الرئيسي عبر VPN آمن.",
-      description:
-        "تصميم وتشغيل الربط بين مواقع البناء والمكتب الرئيسي باستخدام جدران Sophos UTM وأجهزة Sophos RED لإنشاء اتصال VPN آمن ومستقر لكل موقع.\n\nشمل العمل تهيئة مبدّلات Cisco وتقسيم الشبكة إلى VLANs، وتجهيز الشبكات السلكية واللاسلكية في المواقع، ومراقبة التوفر والأداء عبر PRTG مع معالجة أعطال الاتصال فور ظهورها.",
-      tags: ["Sophos UTM", "Sophos RED", "Cisco", "VLAN", "PRTG"],
-      org: "CAP France BAT SA",
-      year: "2015 – 2025",
-      images: [
-        "assets/img/projects/sites-vpn-1.jpg",
-        "assets/img/projects/sites-vpn-2.jpg"
-      ]
-    },
-    {
-      title: "منظومة النسخ الاحتياطي 3-2-1",
-      summary: "حماية بيانات الشركة بثلاث نسخ على وسيطين ونسخة خارج الموقع.",
-      description:
-        "بناء منظومة نسخ احتياطي متكاملة وفق استراتيجية 3-2-1: ثلاث نسخ من البيانات، على نوعين من وسائط التخزين، مع نسخة خارج الموقع.\n\nاستُخدم Veeam لنسخ الخوادم الافتراضية، وSynology Active Backup for Business للأجهزة والخوادم، وSnapshot Replication وHyper Backup للنسخ المحلي، وSynology C2 للنسخة السحابية، إلى جانب أرشفة البريد عبر GFI Archiver.",
-      tags: ["Veeam", "Synology", "Hyper Backup", "Synology C2", "GFI Archiver"],
-      org: "CAP France BAT SA",
-      year: "2015 – 2025",
-      images: [
-        "assets/img/projects/backup-1.jpg",
-        "assets/img/projects/backup-2.jpg"
-      ]
-    },
-    {
-      title: "البيئة الافتراضية والخدمات المركزية",
-      summary: "خوادم VMware وخدمات Active Directory والبريد وربطها بالسحابة.",
-      description:
-        "إدارة الخوادم الفعلية والافتراضية على VMware ESXi وvCenter، وتشغيل خدمات Windows Server الأساسية: Active Directory وDNS وDHCP وGroup Policy وExchange Server 2016.\n\nإدارة حسابات وتراخيص Microsoft 365، ومزامنة Active Directory المحلي مع Microsoft Entra ID، ودمج وحدات Synology NAS مع الدليل النشط لإدارة الصلاحيات والمجلدات المشتركة.",
-      tags: ["VMware ESXi", "vCenter", "Active Directory", "Exchange 2016", "Microsoft 365", "Entra ID"],
-      org: "CAP France BAT SA",
-      year: "2015 – 2025",
-      images: [
-        "assets/img/projects/virtualization-1.jpg"
-      ]
-    },
-    {
-      title: "تجهيز البنية التقنية لمواقع البناء",
-      summary: "من تخطيط الاحتياج والتوريد إلى التركيب والاختبار في كل موقع جديد.",
-      description:
-        "تخطيط متطلبات تقنية المعلومات لكل موقع بناء جديد لضمان بيئة عمل متكاملة للموظفين من اليوم الأول.\n\nشمل ذلك إعداد قوائم المعدات ومراجعة المخزون، وجمع عروض الموردين ومقارنتها، وتوريد الشبكات السلكية واللاسلكية والخوادم وكاميرات المراقبة وأنظمة الحضور والطابعات والراسمات، ثم الإشراف على التركيب والتهيئة والاختبار.",
-      tags: ["تخطيط", "توريد", "CCTV", "أنظمة الحضور", "قيادة فريق"],
-      org: "CAP France BAT SA",
-      year: "2025 – 2026",
-      images: [
-        "assets/img/projects/site-setup-1.jpg",
-        "assets/img/projects/site-setup-2.jpg"
-      ]
-    }
-  ],
-
-  /* ---------- الخبرات (الأحدث أولاً) ---------- */
+  /* ---------- Experience (newest first) ---------- */
   experience: [
     {
-      role: "مهندس شبكات",
+      role: "Network Engineer",
       org: "Unicon Holding",
-      place: "الرياض، السعودية",
-      period: "أبريل 2026 – حتى الآن",
+      place: "Riyadh, Saudi Arabia",
+      period: "April 2026 – Present",
       points: [
-        "إدارة جدار UniFi Cloud Gateway الناري ووصول المستخدمين عن بُعد عبر VPN.",
-        "إدارة تخزين Synology NAS والمجلدات المشتركة وصلاحيات المستخدمين.",
-        "إدارة مستخدمي وحسابات Microsoft 365 بما فيها النسخ الاحتياطي للحسابات.",
-        "مراقبة عمليات النسخ الاحتياطي للخوادم وإدارتها.",
-        "دعم فني يومي ومعالجة أعطال الأجهزة والبرامج والشبكة.",
-        "تجهيز أجهزة الموظفين الجدد وتثبيت الأنظمة والتطبيقات الأساسية.",
-        "إدارة تراخيص AutoCAD ونظام الحضور بالبصمة."
+        "Manage the UniFi Cloud Gateway firewall and VPN access for remote users.",
+        "Administer Synology NAS storage, shared folders, and user permissions.",
+        "Manage Microsoft 365 users and accounts, including account backup.",
+        "Monitor and manage server backup operations.",
+        "Provide daily helpdesk support and troubleshoot hardware, software, and network issues.",
+        "Prepare laptops and install operating systems and essential applications for new employees.",
+        "Manage AutoCAD software licenses and the biometric attendance system."
       ]
     },
     {
-      role: "رئيس قسم تقنية المعلومات",
+      role: "Head of IT Department",
       org: "CAP France BAT SA",
       place: "",
-      period: "مارس 2025 – مارس 2026",
+      period: "March 2025 – March 2026",
       points: [
-        "الإشراف على فريق تقنية المعلومات وتوزيع المهام ومتابعة التشغيل اليومي.",
-        "تخطيط متطلبات تقنية المعلومات لمواقع البناء لضمان بيئة عمل متكاملة.",
-        "إعداد قوائم المعدات ومراجعة المخزون وتنسيق التوريد ومقارنة عروض الموردين.",
-        "توريد الشبكات والخوادم وكاميرات المراقبة وأنظمة الحضور والطابعات والراسمات.",
-        "الإشراف على تركيب المعدات وتهيئتها واختبارها.",
-        "مواصلة الإشراف على الشبكات والخوادم والأمن والنسخ الاحتياطي.",
-        "إدارة الأصول التقنية: التسليم، وإخلاء طرف الموظفين، واستبعاد الأجهزة التالفة."
+        "Supervised the IT team, assigned work, and monitored daily operations.",
+        "Planned IT requirements for construction sites to ensure staff had a complete, working IT environment.",
+        "Prepared equipment lists, checked stock, and coordinated procurement for required IT equipment.",
+        "Obtained and compared supplier quotations and coordinated purchases.",
+        "Managed procurement for wired and wireless networks, servers, CCTV, attendance systems, printers, photocopiers, and plotters.",
+        "Supervised equipment installation, configuration, and testing.",
+        "Continued overseeing networks, servers, security, and backups while delegating routine support and device setup.",
+        "Managed IT assets, including equipment allocation, employee clearances, and retirement of damaged or outdated devices."
       ]
     },
     {
-      role: "مهندس شبكات",
+      role: "Network Engineer",
       org: "CAP France BAT SA",
       place: "",
-      period: "يونيو 2015 – فبراير 2025",
+      period: "June 2015 – February 2025",
       points: [
-        "تهيئة الشبكات السلكية واللاسلكية ومبدّلات Cisco والـVLANs وربط المواقع بالمكتب الرئيسي.",
-        "مراقبة أداء الشبكة والخوادم عبر PRTG ومعالجة مشكلات التوفر والاتصال.",
-        "إدارة جدران Sophos UTM وربط المواقع عبر أجهزة Sophos RED VPN.",
-        "إدارة الخوادم الفعلية والافتراضية عبر VMware ESXi وvCenter.",
-        "إدارة Active Directory وDNS وDHCP وGroup Policy وExchange Server 2016.",
-        "إدارة Microsoft 365 ومزامنة الدليل النشط مع Microsoft Entra ID.",
-        "تطبيق النسخ الاحتياطي عبر Veeam وحلول Synology وفق استراتيجية 3-2-1.",
-        "تشغيل أنظمة الاتصالات Avaya IP Office 500 وأنظمة المراقبة والتحكم بالدخول."
+        "Configured and maintained wired and wireless networks, Cisco switches, VLANs, and connectivity between construction sites and head office.",
+        "Monitored network and server performance with PRTG and resolved availability and connectivity issues.",
+        "Managed Sophos UTM firewalls and connected sites using Sophos RED VPN devices.",
+        "Administered physical and virtual servers using VMware ESXi and vCenter.",
+        "Managed Windows Server services, including Active Directory, DNS, DHCP, Group Policy, and Exchange Server 2016.",
+        "Managed Microsoft 365 accounts and licenses and synchronized on-premises Active Directory with Microsoft Entra ID.",
+        "Administered Synology NAS systems, shared folders, permissions, Active Directory integration, and data replication.",
+        "Implemented and maintained backups using Veeam, Synology Active Backup for Business, Snapshot Replication, Hyper Backup, and Synology C2, following the 3-2-1 backup strategy.",
+        "Managed email archiving with GFI Archiver.",
+        "Configured and maintained Avaya IP Office 500 telephony systems across sites.",
+        "Maintained CCTV systems using Synology Surveillance Station, AXIS, and Hikvision, and administered Suprema access control and attendance systems."
       ]
     },
     {
-      role: "مهندس شبكات",
+      role: "Network Engineer",
       org: "TechnoGate IT Company",
       place: "",
-      period: "يناير 2015 – مارس 2015",
+      period: "January 2015 – March 2015",
       points: [
-        "تخطيط وتصميم وتركيب شبكات LAN وVLAN وWAN.",
-        "تهيئة مبدّلات Cisco Catalyst 6509-E الرئيسية و3560 و3650 PoE و3750-X.",
-        "تهيئة وحدات التحكم اللاسلكية Cisco 5508 ونقاط الوصول.",
-        "تطبيق أمن الشبكات السلكية واللاسلكية وشبكات WAN."
+        "Planned, designed, installed, and configured LAN, VLAN, and WAN networks.",
+        "Configured Cisco Catalyst 6509-E core switches and Catalyst 3560, 3650 PoE, and 3750-X switches.",
+        "Configured Cisco 5508 Wireless LAN Controllers and wireless access points.",
+        "Implemented network security for wired, wireless, and WAN environments."
       ]
     },
     {
-      role: "مهندس شبكات ودعم فني",
-      org: "ديوان الضرائب السوداني",
-      place: "السودان",
-      period: "أكتوبر 2008 – أكتوبر 2014",
+      role: "Network and Support Engineer",
+      org: "Taxation Chamber of Sudan",
+      place: "",
+      period: "October 2008 – October 2014",
       points: [
-        "تركيب وصيانة موجّهات ومبدّلات Cisco لربط شبكات LAN وWAN.",
-        "ربط الفروع عبر التوجيه الثابت وOSPF وEIGRP ومعالجة أعطال الاتصال.",
-        "إدارة Windows Server 2003/2008 وActive Directory وExchange Server 2003.",
-        "تهيئة جدران Netasq النارية: قواعد التصفية وNAT والتوفر العالي.",
-        "تقديم الدعم الفني للمستخدمين في الأجهزة والبرامج والطابعات والشبكة."
+        "Installed and maintained Cisco routers and switches for LAN and WAN connectivity.",
+        "Configured VLANs on Cisco Catalyst 2950 and 2960 switches.",
+        "Connected branches using static routing, OSPF, and EIGRP and resolved network connectivity issues.",
+        "Administered Windows Server 2003 and 2008, Active Directory, DNS, DHCP, Group Policy, and user accounts.",
+        "Administered Microsoft Exchange Server 2003 and supported email users.",
+        "Configured Netasq firewalls, including filtering rules, NAT, and high availability.",
+        "Managed shared files, printers, and user access permissions.",
+        "Provided helpdesk support and resolved hardware, software, printer, and network issues."
       ]
     }
   ],
 
-  /* ---------- التعليم ---------- */
+  /* ---------- Education ---------- */
   education: [
     {
-      degree: "بكالوريوس الشرف في الهندسة الكهربائية والإلكترونية (هندسة الحاسوب)",
-      org: "جامعة العلوم والتقانة",
+      degree: "B.Sc. (Honors) in Electrical and Electronic Engineering (Computer Engineering)",
+      org: "University of Science and Technology",
       period: "2003 – 2007"
     }
   ],
 
-  /* ---------- الشهادات والدورات ---------- */
+  /* ---------- Certifications & Training ---------- */
   certifications: [
     { name: "Cisco Certified Network Associate (CCNA)", year: "2013" },
-    { name: "دبلوم الاتصالات المهني — بتقدير ممتاز، أكاديمية سوداتل", year: "2010" },
-    { name: "Netasq Administrator & Netasq Expert — عمّان، الأردن", year: "2014" },
-    { name: "Axis Academy: Fundamentals & Video Management Software", year: "2019" },
+    { name: "CCNP self-study, including exam topics", year: "" },
+    { name: "Diploma in Telecommunications Professional, Excellent grade — Sudatel Telecommunications Academy", year: "2010" },
+    { name: "Netasq Administrator and Netasq Expert Training — iaxcess Training Center, Amman, Jordan", year: "2014" },
     { name: "Windows Server 2016 Active Directory", year: "" },
     { name: "Exchange Server 2016", year: "" },
-    { name: "دراسة ذاتية لمنهج CCNP ومواضيع الاختبار", year: "" }
+    { name: "Axis Communications Academy Fundamentals Training", year: "2019" },
+    { name: "Axis Communications Academy Axis Video Management Software", year: "2019" }
   ],
 
-  /* ---------- المهارات ---------- */
+  /* ---------- Core Skills ---------- */
   skills: [
-    { group: "الشبكات المؤسسية", items: ["LAN / WAN", "Cisco Routers & Switches", "VLAN", "OSPF", "EIGRP", "Wireless"] },
-    { group: "أمن الشبكات", items: ["Sophos UTM", "UniFi Gateway", "Netasq", "VPN", "NAT", "Firewall Rules"] },
-    { group: "خدمات الشبكة", items: ["TCP/IP", "DNS", "DHCP", "Active Directory", "Group Policy", "Entra ID Sync"] },
-    { group: "الأنظمة والسحابة", items: ["Windows Server", "VMware ESXi", "vCenter", "Microsoft 365", "Exchange Server"] },
-    { group: "التخزين والنسخ الاحتياطي", items: ["Synology NAS", "Veeam", "Active Backup", "Hyper Backup", "Synology C2", "3-2-1"] },
-    { group: "المراقبة والدعم", items: ["PRTG", "تحليل جذور الأعطال", "Helpdesk", "دعم المستخدمين"] },
-    { group: "بنية تحتية أخرى", items: ["Avaya IP Office", "CCTV", "التحكم بالدخول", "أنظمة الحضور", "إدارة الأصول"] },
-    { group: "القيادة", items: ["إدارة فرق التقنية", "تخطيط المواقع", "التوريد", "التركيب والاختبار"] }
+    { group: "Enterprise Networking", items: ["LAN/WAN", "Cisco routers and switches", "VLANs", "Routing and switching", "OSPF", "EIGRP", "Wired and wireless networks"] },
+    { group: "Network Security", items: ["Sophos UTM", "Netasq firewalls", "VPNs", "NAT", "Firewall rules", "Remote access"] },
+    { group: "Network Services", items: ["TCP/IP", "DNS", "DHCP", "Active Directory", "Group Policy", "Microsoft Entra ID synchronization"] },
+    { group: "Systems and Cloud", items: ["Windows Server", "VMware ESXi", "vCenter", "Microsoft 365", "Exchange Server"] },
+    { group: "Monitoring and Support", items: ["PRTG", "Incident troubleshooting", "Root cause analysis", "Helpdesk and user support"] },
+    { group: "Storage and Backup", items: ["Synology NAS", "Veeam", "Synology Active Backup for Business", "Hyper Backup", "Snapshot Replication", "Synology C2", "3-2-1 backup strategy"] },
+    { group: "Other Infrastructure", items: ["Avaya IP Office", "CCTV", "Access control", "Attendance systems", "IT asset management", "Vendor and ISP coordination"] },
+    { group: "Leadership", items: ["IT team supervision", "Site infrastructure planning", "Procurement", "Equipment installation and testing"] }
   ],
 
-  languages: ["العربية (اللغة الأم)", "الإنجليزية"]
+  /* ---------- Additional Information ---------- */
+  additional: [
+    { label: "Languages", value: "Arabic (native); English" },
+    { label: "Iqama", value: "Transferable" },
+    { label: "Driving licence", value: "Saudi Arabia" },
+    { label: "Marital Status", value: "Married" }
+  ]
 };
